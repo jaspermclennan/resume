@@ -1,4 +1,4 @@
 # resume
-PDF version of my résumé.
+PDF version of my resume.
 
 
